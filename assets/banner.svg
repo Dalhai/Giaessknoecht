@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Giässknöcht — plant management, tended well">
+  <title>Giässknöcht</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f3d2e"/>
+      <stop offset="0.55" stop-color="#176b4a"/>
+      <stop offset="1" stop-color="#2e9e6a"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9be38c"/>
+      <stop offset="1" stop-color="#4cc27e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#06231a" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- card -->
+  <rect x="16" y="16" width="1168" height="288" rx="36" fill="url(#bg)"/>
+  <rect x="16" y="16" width="1168" height="288" rx="36" fill="url(#glow)"/>
+  <rect x="16.5" y="16.5" width="1167" height="287" rx="35.5" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- emblem: a sprouting leaf with a water drop -->
+  <g transform="translate(108 160)" filter="url(#soft)">
+    <circle r="84" fill="#ffffff" fill-opacity="0.06"/>
+    <!-- stem -->
+    <path d="M0 64 C0 24 0 4 0 -8" fill="none" stroke="#bde6a8" stroke-width="7" stroke-linecap="round"/>
+    <!-- left leaf -->
+    <path d="M0 22 C-44 18 -62 -16 -52 -52 C-14 -46 6 -14 0 22 Z" fill="url(#leaf)"/>
+    <path d="M-4 16 C-22 4 -38 -18 -46 -40" fill="none" stroke="#1c6b46" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+    <!-- right leaf -->
+    <path d="M0 6 C44 2 64 -34 56 -72 C16 -64 -6 -28 0 6 Z" fill="url(#leaf)"/>
+    <path d="M2 0 C22 -14 40 -38 48 -60" fill="none" stroke="#1c6b46" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+    <!-- water drop -->
+    <path d="M2 -78 C16 -58 22 -48 22 -38 a20 20 0 1 1 -40 0 C-18 -48 -12 -58 2 -78 Z" fill="#bfeaff" fill-opacity="0.95"/>
+    <circle cx="-4" cy="-40" r="6" fill="#ffffff" fill-opacity="0.7"/>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="248" y="168" font-size="92" font-weight="800" fill="#ffffff" letter-spacing="1">Gi&#228;sskn&#246;cht</text>
+    <text x="252" y="218" font-size="30" font-weight="500" fill="#cdebd6" letter-spacing="4">PLANT MANAGEMENT, TENDED WELL</text>
+  </g>
+</svg>
